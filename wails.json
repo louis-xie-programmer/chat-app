@@ -1,0 +1,14 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "chat-app",
+  "description": "桌面即时聊天应用",
+  "outputfilename": "chat-app",
+  "frontend:install": "yarn install",
+  "frontend:build": "yarn build",
+  "frontend:dev:watcher": "yarn dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "laiys",
+    "email": "xiezhaoyang@gmail.com"
+  }
+}
